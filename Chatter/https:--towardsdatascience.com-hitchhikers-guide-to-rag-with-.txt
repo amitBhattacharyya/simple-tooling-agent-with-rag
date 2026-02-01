@@ -1,0 +1,1 @@
+https://towardsdatascience.com/hitchhikers-guide-to-rag-with-chatgpt-api-and-langchain/
